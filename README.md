@@ -13,3 +13,10 @@ they are sposed to be payed from the menue.py this does not need python installe
 <img width="3525" height="2104" alt="1000057190" src="https://github.com/user-attachments/assets/0434ade2-d511-4723-8828-6e111369a2aa" />
 
 the images are atached her and will be in the realse to
+
+## Windows menu
+
+Download `menu1.exe` from the latest GitHub release to use the menu without
+installing Python. The executable bundles `python1.py`, `tictactoe.py`, and
+`hangman1.py`. The release workflow builds and attaches the executable whenever
+a release is published.
