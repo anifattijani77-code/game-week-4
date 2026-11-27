@@ -8,6 +8,9 @@ this is a tictactoe game with screen but the recgnition of who won does not work
 secondly there is a generator wich tells you wether to do something or not to do it 
 lastly i started a hangmangame wich is just at his starting phase
 
+or menu1
+the games was inspired by me liking tictactoe very much and never being able to deside
+
 they are sposed to be payed from the menue.py this does not need python installed
 <img width="4000" height="3000" alt="1000057191" src="https://github.com/user-attachments/assets/30332ad7-6aae-47f4-81f1-9b2186138a18" />
 <img width="3525" height="2104" alt="1000057190" src="https://github.com/user-attachments/assets/0434ade2-d511-4723-8828-6e111369a2aa" />
